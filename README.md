@@ -7,9 +7,9 @@
 
 - 🔭 I’m currently working on **My mind**
 
-- 🌱 I’m currently learning **Back**
+- 🌱 I’m currently learning **Ops**
 
-- 👯 I’m looking to collaborate on **Wec**
+- 👯 I’m looking to collaborate on **IC**
 
 - 💬 Ask me about **Anything**
 
