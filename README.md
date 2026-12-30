@@ -5,10 +5,10 @@
 <p>Full-stack developer building web, mobile and desktop apps.</p>
 
 <p>
-  <img src="https://api.iconify.design/lucide/target.svg?color=%233fb950" width="18" height="18" align="center" alt="" />&nbsp; Currently working on <b>myself</b><br/>
+  <img src="https://api.iconify.design/lucide/target.svg?color=%233fb950" width="18" height="18" align="center" alt="" />&nbsp; Currently working on <b>Myself</b><br/>
   <img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%233fb950" width="18" height="18" align="center" alt="" />&nbsp; Studying <b>Management</b><br/>
-  <img src="https://api.iconify.design/lucide/server.svg?color=%233fb950" width="18" height="18" align="center" alt="" />&nbsp; Leveling up in <b>DevOps</b>: Linux, VPS, self-hosting, CI/CD<br/>
-  <img src="https://api.iconify.design/lucide/users.svg?color=%233fb950" width="18" height="18" align="center" alt="" />&nbsp; Looking to collaborate on <b>IC</b><br/>
+  <img src="https://api.iconify.design/lucide/server.svg?color=%233fb950" width="18" height="18" align="center" alt="" />&nbsp; Leveling up in <b>DevOps</b><br/>
+  <img src="https://api.iconify.design/lucide/users.svg?color=%233fb950" width="18" height="18" align="center" alt="" />&nbsp; Looking to collaborate on <b>RIC</b><br/>
   <img src="https://api.iconify.design/lucide/message-square.svg?color=%233fb950" width="18" height="18" align="center" alt="" />&nbsp; Ask me about <b>anything</b>
 </p>
 
@@ -28,7 +28,7 @@
   <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,php,laravel,java,spring,mysql,mongodb" alt="Node.js, NestJS, Express, PHP, Laravel, Java, Spring Boot, MySQL, MongoDB" />
 </p>
 
-<p align="center"><b>Mobile &amp; desktop (incl. React Native)</b></p>
+<p align="center"><b>Mobile</b></p>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=react,flutter,dart,electron" alt="React Native, Flutter, Dart, Electron" />
