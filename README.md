@@ -1,18 +1,18 @@
 <h1 align="center">Shed</h1>
 
-<p align="center">
-  <img src="edoc.gif" alt="Terminal typing: In edoc we trust" width="480" />
+<img src="edoc.svg" alt="Terminal typing: In edoc we trust" width="400" align="left" />
+
+<p>Full-stack developer building web, mobile and desktop apps.</p>
+
+<p>
+  <img src="https://api.iconify.design/lucide/target.svg?color=%233fb950" width="18" height="18" align="center" alt="" />&nbsp; Currently working on <b>myself</b><br/>
+  <img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%233fb950" width="18" height="18" align="center" alt="" />&nbsp; Studying <b>Management</b><br/>
+  <img src="https://api.iconify.design/lucide/server.svg?color=%233fb950" width="18" height="18" align="center" alt="" />&nbsp; Leveling up in <b>DevOps</b>: Linux, VPS, self-hosting, CI/CD<br/>
+  <img src="https://api.iconify.design/lucide/users.svg?color=%233fb950" width="18" height="18" align="center" alt="" />&nbsp; Looking to collaborate on <b>IC</b><br/>
+  <img src="https://api.iconify.design/lucide/message-square.svg?color=%233fb950" width="18" height="18" align="center" alt="" />&nbsp; Ask me about <b>anything</b>
 </p>
 
-<p align="center">Full-stack developer building web, mobile and desktop apps.</p>
-
-<p align="center">
-  <img src="icons/focus.svg" width="18" height="18" align="center" alt="" />&nbsp; Currently working on <b>myself</b><br/>
-  <img src="icons/study.svg" width="18" height="18" align="center" alt="" />&nbsp; Studying <b>Management</b><br/>
-  <img src="icons/ops.svg" width="18" height="18" align="center" alt="" />&nbsp; Leveling up in <b>DevOps</b>: Linux, VPS, self-hosting, CI/CD<br/>
-  <img src="icons/collab.svg" width="18" height="18" align="center" alt="" />&nbsp; Looking to collaborate on <b>IC</b><br/>
-  <img src="icons/ask.svg" width="18" height="18" align="center" alt="" />&nbsp; Ask me about <b>anything</b>
-</p>
+<br clear="both" />
 
 <h3 align="center">Stack</h3>
 
