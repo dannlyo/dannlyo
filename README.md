@@ -16,29 +16,28 @@
 
 <h3 align="center">Stack</h3>
 
-<p align="center"><b>Web</b></p>
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,vue,nuxtjs,react,nextjs" alt="TypeScript, Vue, Nuxt, React, Next.js" />
+  <b>Web</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Mobile</b>
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,vue,nuxtjs,react,nextjs" height="36" alt="TypeScript, Vue, Nuxt, React, Next.js" />
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=react,flutter,dart,electron" height="36" alt="React Native, Flutter, Dart, Electron" />
 </p>
 
-<p align="center"><b>Backend &amp; data</b></p>
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,php,laravel,java,spring,mysql,mongodb" alt="Node.js, NestJS, Express, PHP, Laravel, Java, Spring Boot, MySQL, MongoDB" />
+  <b>Backend &amp; data</b>
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,php,laravel,java,spring,mysql,mongodb" height="36" alt="Node.js, NestJS, Express, PHP, Laravel, Java, Spring Boot, MySQL, MongoDB" />
 </p>
 
-<p align="center"><b>Mobile</b></p>
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,flutter,dart,electron" alt="React Native, Flutter, Dart, Electron" />
+  <b>Ops &amp; tools</b>
 </p>
-
-<p align="center"><b>Ops &amp; tools</b></p>
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,git,github,githubactions,postman,figma" alt="Linux, Git, GitHub, GitHub Actions, Postman, Figma" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swagger/swagger-original.svg" alt="Swagger" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=linux,git,github,githubactions,postman,figma" height="36" alt="Linux, Git, GitHub, GitHub Actions, Postman, Figma" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swagger/swagger-original.svg" height="36" alt="Swagger" />
 </p>
 
 <h3 align="center">Connect</h3>
